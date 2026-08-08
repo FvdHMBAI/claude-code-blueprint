@@ -11,6 +11,12 @@
 
 ---
 
+<p align="center">
+  <img src="demo/demo.gif" alt="Claude Code Blueprint Demo" width="700">
+</p>
+
+---
+
 ## What This Is
 
 This repository shares the patterns, guard rails, and automation strategies behind a production system where **one developer** ships and operates **13+ live SaaS applications** — with AI doing the heavy lifting.
