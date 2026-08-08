@@ -173,6 +173,23 @@ Hook guards that block pushes to main/master/production at the CLI level. Combin
 4. **Fail safe** — When a guard can't determine safety, it blocks. False positives > false negatives.
 5. **Self-improving** — Track what works. Crystallize patterns. Delete what doesn't.
 
+## How It Compares
+
+| | Claude Code Blueprint | Cursor Rules | Aider Conventions | Copilot Instructions | Windsurf Rules |
+|---|---|---|---|---|---|
+| **Pre-execution guards** | Yes (hook dispatcher) | No | No | No | No |
+| **Post-execution scanning** | Yes (output guards) | No | No | No | No |
+| **Skills system** | Yes (52+ composable skills) | No | No | No | No |
+| **Multi-agent fleet** | Yes (typed agent roles) | No | No | No | No |
+| **Model routing by task** | Yes (Haiku/Sonnet/Opus) | No | No | No | No |
+| **Self-improving patterns** | Yes (crystallization loop) | No | No | No | No |
+| **Project rules** | Yes (CLAUDE.md) | Yes (.cursorrules) | Yes (.aider.conf) | Yes (.github/copilot) | Yes (.windsurfrules) |
+| **IDE integration** | CLI + VS Code | Full IDE | CLI | Full IDE | Full IDE |
+| **Production-tested** | 13+ SaaS products | Community patterns | Community patterns | Microsoft internal | Community patterns |
+| **Open source** | Yes (MIT) | Partially | Yes | Partially | Partially |
+
+**Different scope.** Cursor Rules and Copilot Instructions define coding style and project context. Blueprint covers that plus security enforcement, overnight automation, multi-agent coordination, and continuous improvement. It is a complete operating system for AI-powered development, not just a config file.
+
 ## Contributing
 
 Found a pattern that works? Open a PR. The best contributions are:
