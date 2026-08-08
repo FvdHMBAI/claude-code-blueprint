@@ -1,5 +1,7 @@
 # Claude Code Blueprint
 
+[![Part of AgentStack](https://img.shields.io/badge/Part%20of-AgentStack-blue?style=flat-square)](https://github.com/FvdHMBAI/agent-stack)
+
 **How a solo founder runs 13+ SaaS products with AI-powered development.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -186,4 +188,13 @@ Please keep examples generic — no project-specific code, no secrets, no intern
 
 MIT License — see [LICENSE](LICENSE).
 
-Built by [Frederik von der Heyden](https://frederikvonderheyden.de) with Claude Code.
+---
+
+<p align="center">
+  Built by <a href="https://frederikvonderheyden.de">Frederik von der Heyden</a> with Claude Code.<br>
+  Part of <a href="https://github.com/FvdHMBAI/agent-stack">AgentStack</a>: the complete governance layer for AI agents.
+</p>
+
+<p align="center">
+  If this blueprint helps you build with Claude Code, consider giving it a <a href="https://github.com/FvdHMBAI/claude-code-blueprint">star</a>. It helps others find it.
+</p>
